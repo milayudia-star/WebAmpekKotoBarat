@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pemerintahan Nagari Ampek Koto Barat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f2f7; /* Light blue background */
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header {
+            background: #0d47a1; /* Dark blue header */
+            color: white;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: 3px solid #1565c0; /* Slightly lighter blue border */
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+        }
+
+        header ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        header li {
+            float: left;
+            display: inline;
+            padding: 0 20px 0 20px;
+        }
+
+        header #branding {
+            float: left;
+        }
+
+        header #branding h1 {
+            margin: 0;
+        }
+
+        header nav {
+            float: right;
+            margin-top: 10px;
+        }
+
+        header .highlight, header .current a {
+            color: #29b6f6; /* Lighter blue highlight */
+            font-weight: bold;
+        }
+
+        header a:hover {
+            color: #bbdefb; /* Very light blue hover */
+            font-weight: bold;
+        }
+
+        #showcase {
+            min-height: 400px;
+            background: url('pemerintahan.jpg') no-repeat center/cover;
+            text-align: center;
+            color: white;
+        }
+
+        #showcase h1 {
+            margin-top: 100px;
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        #showcase p {
+            font-size: 20px;
+        }
+
+        #newsletter {
+            padding: 15px;
+            color: white;
+            background: #1565c0; /* Slightly lighter blue newsletter */
+        }
+
+        #newsletter h1 {
+            float: left;
+        }
+
+        #newsletter form {
+            float: right;
+            margin-top: 15px;
+        }
+
+        #newsletter input[type="email"] {
+            padding: 4px;
+            height: 25px;
+            width: 250px;
+            border: 1px solid #bbdefb; /* Light blue border */
+        }
+
+        .button_1 {
+            height: 38px;
+            background: #1e88e5; /* Medium blue button */
+            border: 0;
+            padding-left: 20px;
+            padding-right: 20px;
+            color: white;
+        }
+
+        article#main-col {
+            float: left;
+            width: 65%;
+        }
+
+        aside#sidebar {
+            float: right;
+            width: 30%;
+            margin-top: 10px;
+        }
+
+        #main-col h1 {
+            font-size: 25px;
+            color: #1565c0; /* Slightly lighter blue heading */
+        }
+
+        .dark {
+            padding: 15px;
+            background: #1565c0; /* Slightly lighter blue dark section */
+            color: white;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            padding: 20px;
+            margin-top: 20px;
+            color: white;
+            background-color: #0d47a1; /* Dark blue footer */
+            text-align: center;
+        }
+
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #bbdefb; /* Light blue border */
+        }
+
+        th {
+            background-color: #1e88e5; /* Medium blue table header */
+            color: white;
+            text-transform: uppercase;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #e3f2fd; /* Very light blue for even rows */
+        }
+
+        /* Media Queries */
+        @media(max-width: 768px) {
+            header #branding,
+            header nav,
+            header nav li,
+            #newsletter h1,
+            #newsletter form,
+            #boxes .box,
+            article#main-col,
+            aside#sidebar {
+                float: none;
+                text-align: center;
+                width: 100%;
+            }
+
+            header {
+                padding-bottom: 50px;
+            }
+
+            #showcase h1 {
+                margin-top: 40px;
+            }
+
+            #newsletter form {
+                margin-top: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1><span class="highlight">Nagari</span> Ampek Koto Barat</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li class="current"><a href="pemerintahan.html">Pemerintahan</a></li>
+                    <li><a href="ekonomi.html">Ekonomi</a></li>
+                    <li><a href="prasarana.html">Prasarana</a></li>
+                    <li><a href="budaya.html">Budaya</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="showcase">
+        <div class="container">
+            <h1>Pemerintahan Nagari Ampek Koto Barat</h1>
+            <p>Informasi Struktur dan Aparatur Pemerintahan Nagari.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <article id="main-col">
+            <h1>Struktur Pemerintahan</h1>
+            <p>Pemerintahan Nagari Ampek Koto Barat terdiri dari:</p>
+
+            <h2>Aparatur Nagari</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Jabatan</th>
+                        <th>Pendidikan</th>
+                        <th>Umur</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Indra Wardi, SP</td>
+                        <td>Pj. Wali Nagari</td>
+                        <td>S.1</td>
+                        <td>57</td>
+                    </tr>
+                    <tr>
+                        <td>Endi Saputra, S.Th.I</td>
+                        <td>Sekretaris Nagari</td>
+                        <td>S.1</td>
+                        <td>31</td>
+                    </tr>
+                    <tr>
+                        <td>Imam Sayuti</td>
+                        <td>Kaur Pemerintahan</td>
+                        <td>SUPMN</td>
+                        <td>35</td>
+                    </tr>
+                    <tr>
+                        <td>Susi Siswanti, S.Pd</td>
+                        <td>Kaur Umum</td>
+                        <td>S.1</td>
+                        <td>25</td>
+                    </tr>
+                    <tr>
+                        <td>Desi Taspia, S.Pt</td>
+                        <td>Kaur Ekbang</td>
+                        <td>S.1</td>
+                        <td>23</td>
+                    </tr>
+                    <tr>
+                        <td>Netra Yunita, S.Pd</td>
+                        <td>Kaur Kesra</td>
+                        <td>S.1</td>
+                        <td>23</td>
+                    </tr>
+                    <tr>
+                        <td>Azla Ismathulhuda, S.Si</td>
+                        <td>Staf</td>
+                        <td>S-1</td>
+                        <td>23</td>
+                    </tr>
+                    <tr>
+                        <td>Baharuddin, S.HI</td>
+                        <td>Staf</td>
+                        <td>S.1</td>
+                        <td>31</td>
+                    </tr>
+                    <tr>
+                        <td>Delmita, S.Pd</td>
+                        <td>Staf</td>
+                        <td>S.1</td>
+                        <td>25</td>
+                    </tr>
+                    <tr>
+                        <td>Anggia Putri Marsha</td>
+                        <td>Staf</td>
+                        <td>SMK</td>
+                        <td>20</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Badan Musyawarah Nagari (BAMUS)</h2>
+            <p>Berikut adalah anggota BAMUS Nagari Kinali periode 2014-2020:</p>
+            <ul>
+                <li>Zainuddin Syam - Ketua</li>
+                <li>[Nama] - Wakil Ketua</li>
+                <li>[Nama] - Anggota</li>
+                <li>[Nama] - Anggota</li>
+                <li>[Nama] - Anggota</li>
+                <li>[Nama] - Anggota</li>
+                <li>[Nama] - Anggota</li>
+                <li>[Nama] - Anggota</li>
+                <li>[Nama] - Anggota</li>
+                <li>[Nama] - Anggota</li>
+                <li>[Nama] - Sekretaris</li>
+            </ul>
+
+            <h2>Lembaga-Lembaga Nagari</h2>
+            <ul>
+                <li>PKK - Ada</li>
+                <li>PEMUDA NAGARI - Ada</li>
+                <li>KARANG TARUNA - Ada</li>
+                <li>BAMUS - [Status]</li>
+                <li>BMASN - [Status]</li>
+                <li>KAN - [Status]</li>
+                <li>LPM - [Status]</li>
+                <li>BUNDO KANDUANG - [Status]</li>
+            </ul>
+        </article>
+
+        <aside id="sidebar">
+            <div class="dark">
+                <h3>Kontak Pemerintahan</h3>
+                <p>Untuk informasi lebih lanjut, silakan hubungi kantor nagari kami.</p>
+                <p>Alamat: [Alamat Kantor Nagari]</p>
+                <p>Telepon: [Nomor Telepon]</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <p>Nagari Ampek Koto Barat, Copyright &copy; 2025</p>
+    </footer>
+</body>
+</html>

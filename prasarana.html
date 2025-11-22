@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prasarana dan Sarana Nagari Ampek Koto Barat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f2f7; /* Light blue background */
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header {
+            background: #0d47a1; /* Dark blue header */
+            color: white;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: 3px solid #1565c0; /* Slightly lighter blue border */
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+        }
+
+        header ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        header li {
+            float: left;
+            display: inline;
+            padding: 0 20px 0 20px;
+        }
+
+        header #branding {
+            float: left;
+        }
+
+        header #branding h1 {
+            margin: 0;
+        }
+
+        header nav {
+            float: right;
+            margin-top: 10px;
+        }
+
+        header .highlight, header .current a {
+            color: #29b6f6; /* Lighter blue highlight */
+            font-weight: bold;
+        }
+
+        header a:hover {
+            color: #bbdefb; /* Very light blue hover */
+            font-weight: bold;
+        }
+
+        #showcase {
+            min-height: 400px;
+            background: url('prasarana.jpg') no-repeat center/cover;
+            text-align: center;
+            color: white;
+        }
+
+        #showcase h1 {
+            margin-top: 100px;
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        #showcase p {
+            font-size: 20px;
+        }
+
+        #newsletter {
+            padding: 15px;
+            color: white;
+            background: #1565c0; /* Slightly lighter blue newsletter */
+        }
+
+        #newsletter h1 {
+            float: left;
+        }
+
+        #newsletter form {
+            float: right;
+            margin-top: 15px;
+        }
+
+        #newsletter input[type="email"] {
+            padding: 4px;
+            height: 25px;
+            width: 250px;
+            border: 1px solid #bbdefb; /* Light blue border */
+        }
+
+        .button_1 {
+            height: 38px;
+            background: #1e88e5; /* Medium blue button */
+            border: 0;
+            padding-left: 20px;
+            padding-right: 20px;
+            color: white;
+        }
+
+        article#main-col {
+            float: left;
+            width: 65%;
+        }
+
+        aside#sidebar {
+            float: right;
+            width: 30%;
+            margin-top: 10px;
+        }
+
+        #main-col h1 {
+            font-size: 25px;
+            color: #1565c0; /* Slightly lighter blue heading */
+        }
+
+        .dark {
+            padding: 15px;
+            background: #1565c0; /* Slightly lighter blue dark section */
+            color: white;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            padding: 20px;
+            margin-top: 20px;
+            color: white;
+            background-color: #0d47a1; /* Dark blue footer */
+            text-align: center;
+        }
+
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #bbdefb; /* Light blue border */
+        }
+
+        th {
+            background-color: #1e88e5; /* Medium blue table header */
+            color: white;
+            text-transform: uppercase;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #e3f2fd; /* Very light blue for even rows */
+        }
+
+        /* Media Queries */
+        @media(max-width: 768px) {
+            header #branding,
+            header nav,
+            header nav li,
+            #newsletter h1,
+            #newsletter form,
+            #boxes .box,
+            article#main-col,
+            aside#sidebar {
+                float: none;
+                text-align: center;
+                width: 100%;
+            }
+
+            header {
+                padding-bottom: 50px;
+            }
+
+            #showcase h1 {
+                margin-top: 40px;
+            }
+
+            #newsletter form {
+                margin-top: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1><span class="highlight">Nagari</span> Ampek Koto Barat</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="pemerintahan.html">Pemerintahan</a></li>
+                    <li><a href="ekonomi.html">Ekonomi</a></li>
+                    <li  class="current"><a href="prasarana.html">Prasarana</a></li>
+                    <li><a href="budaya.html">Budaya</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="showcase">
+        <div class="container">
+            <h1>Prasarana dan Sarana</h1>
+            <p>Informasi mengenai prasarana dan sarana yang tersedia di Nagari Ampek Koto Barat.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <article id="main-col">
+            <h1>Prasarana Air Bersih</h1>
+            <p>Ketersediaan air bersih untuk kebutuhan penduduk.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Prasarana Air Bersih</th>
+                        <th>Jumlah KK</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Penampungan Air Hujan</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>PDAM</td>
+                        <td>[Jumlah KK]</td>
+                    </tr>
+                    <tr>
+                        <td>Sumur Galian</td>
+                        <td>[Jumlah KK]</td>
+                    </tr>
+                    <tr>
+                        <td>Mata Air</td>
+                        <td>[Jumlah KK]</td>
+                    </tr>
+                    <tr>
+                        <td>Air Sungai</td>
+                        <td>[Jumlah KK]</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h1>Prasarana Olahraga</h1>
+            <p>Fasilitas olahraga untuk mendukung kegiatan masyarakat.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Prasarana Olahraga</th>
+                        <th>Jumlah</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lapangan Sepak Bola</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Lapangan Bulu Tangkis</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Lapangan Volly Ball</td>
+                        <td>1</td>
+                    </tr>
+                <tr>
+                        <td>Lapangan Seni Bela Diri</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Lapangan Tenis</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h1>Prasarana Irigasi</h1>
+            <p>Sistem irigasi untuk mendukung sektor pertanian.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jenis Irigasi</th>
+                        <th>Jumlah</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Teknis</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>½ Teknis</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>Tradisional</td>
+                        <td>1</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h1>Jaringan Transportasi</h1>
+            <p>Kondisi jaringan jalan di Nagari Ampek Koto Barat.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jenis Permukaan</th>
+                        <th>Panjang (Km)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Aspal</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Kerikil</td>
+                        <td>15,8</td>
+                    </tr>
+                    <tr>
+                        <td>Tanah</td>
+                        <td>10</td>
+                    </tr>
+                </tbody>
+            </table>
+
+             <h1>Sarana Pendidikan</h1>
+            <p>Fasilitas pendidikan untuk mendukung kegiatan belajar mengajar.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sarana Pendidikan</th>
+                        <th>Jumlah</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>TK/PAUD</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>SD/Ibtidaiyah/SDM</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>SMP/Tsanawiyah</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>SMU/Aliyah/SMK</td>
+                        <td>1</td>
+                    </tr>
+                     <tr>
+                        <td>Perguruan Tinggi</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+
+             <h1>Sarana Kesehatan</h1>
+            <p>Fasilitas kesehatan untuk mendukung pelayanan kesehatan masyarakat.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sarana Kesehatan</th>
+                        <th>Jumlah</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Polindes</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Posyandu</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>RSUD</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>Klinik KB</td>
+                        <td>-</td>
+                    </tr>
+                     <tr>
+                        <td>Pos KB</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+
+               <h1>Sarana Peribadatan</h1>
+            <p>Fasilitas peribadatan untuk mendukung kegiatan keagamaan masyarakat.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sarana Peribadatan</th>
+                        <th>Jumlah</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Masjid</td>
+                        <td>8</td>
+                    </tr>
+                    <tr>
+                        <td>Mushola</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>Gereja</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>Viara</td>
+                        <td>-</td>
+                    </tr>
+                     <tr>
+                        <td>Pura</td>
+                        <td>-</td>
+                    </tr>
+                     <tr>
+                        <td>Klenteng</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+
+              <h1>Sarana Telekomunikasi</h1>
+            <p>Fasilitas telekomunikasi untuk mendukung kegiatan komunikasi masyarakat.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sarana Telekomunikasi</th>
+                        <th>Jumlah</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pesawat Telepon</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>Kios Pon</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>Wartel</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+
+               <h1>Sarana Perekonomian</h1>
+            <p>Fasilitas perekonomian untuk mendukung kegiatan perekonomian masyarakat.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sarana Perekonomian</th>
+                        <th>Jumlah</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pasar</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>Toko</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>Ruko</td>
+                        <td>-</td>
+                    </tr>
+                     <tr>
+                        <td>Kios</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>Warung</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>KUD</td>
+                        <td>-</td>
+                    </tr>
+                     <tr>
+                        <td>Bank</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </article>
+
+        <aside id="sidebar">
+            <div class="dark">
+                <h3>Informasi Tambahan</h3>
+                <p>Peningkatan prasarana dan sarana terus diupayakan untuk meningkatkan kesejahteraan masyarakat.</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <p>Nagari Ampek Koto Barat, Copyright &copy; 2025</p>
+    </footer>
+</body>
+</html>
